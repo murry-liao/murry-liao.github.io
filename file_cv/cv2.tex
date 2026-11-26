@@ -1,0 +1,364 @@
+\documentclass[10pt]{article}
+
+\usepackage[a4paper,margin=0.75in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{tgheros}
+\usepackage{amssymb}
+\renewcommand{\familydefault}{\sfdefault}
+\usepackage{xcolor}
+\definecolor{accent}{HTML}{3a9ade}
+\definecolor{rule}{HTML}{BFC7CE}
+\definecolor{muted}{HTML}{3a9ade}
+\usepackage{titlesec}
+\usepackage{enumitem}
+\usepackage{graphicx}
+\usepackage{wrapfig}
+\usepackage[font=small,labelfont=bf,labelsep=period,hypcap=false]{caption}
+\captionsetup[figure]{name=Fig.}
+\usepackage{multicol}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,positioning}
+\usepackage[hidelinks,colorlinks=true,urlcolor=accent,linkcolor=accent]{hyperref}
+\usepackage{fancyhdr}
+
+\setlength{\parindent}{0pt}
+\setlength{\emergencystretch}{1.5em}
+\setlength{\parskip}{0pt}
+
+\titleformat{\section}
+  {\bfseries\large}
+  {}{0em}{}
+  [\vspace{1pt}{\color{rule}\titlerule[0.5pt]}]
+\titlespacing*{\section}{0pt}{0.9em}{0.5em}
+
+% date column + content column, used throughout
+\newlength{\datecol}
+\setlength{\datecol}{2.35cm}
+\newcommand{\cvrow}[2]{%
+  \noindent\begin{minipage}[t]{\datecol}\color{accent}\bfseries\small #1\end{minipage}%
+  \begin{minipage}[t]{\dimexpr\linewidth-\datecol\relax}#2\end{minipage}\par\vspace{7pt}%
+}
+% bold 2-digit teal number + content, used for research work and publications
+\newlength{\numcol}
+\setlength{\numcol}{1.5em}
+\newcommand{\cvnum}[2]{%
+  \noindent\begin{minipage}[t]{\numcol}\color{accent}\bfseries #1\end{minipage}%
+  \begin{minipage}[t]{\dimexpr\linewidth-\numcol\relax}#2\end{minipage}\par\vspace{7pt}%
+}
+
+% research plan: sub-heading style and hanging-indent list
+\newcommand{\plansub}[1]{\par\vspace{0.9em}\noindent{\fontsize{11}{13.5}\selectfont\bfseries #1}\par\vspace{0.3em}}
+\newenvironment{planlist}{\begin{list}{}{\setlength{\leftmargin}{2.2em}\setlength{\itemindent}{-2.2em}\setlength{\itemsep}{3pt}\setlength{\topsep}{3pt}\setlength{\parsep}{0pt}}}{\end{list}}
+
+\pagestyle{empty}
+
+\begin{document}
+
+%---------------------------------------------------------
+% Header
+%---------------------------------------------------------
+{\Huge\bfseries Zehong Liao}\\[0.3em]
+
+\vspace{0.1em}
+\section*{Personal Information}
+\begin{itemize}[leftmargin=1.2em,itemsep=4pt,topsep=2pt,label={\color{accent}$\blacktriangleright$}]
+
+\item \textbf{Name:} Zehong Liao
+
+\item \textbf{Date:} June 28, 1997
+
+\item \textbf{Nationality}: China
+
+\item \textbf{Email} \href{mailto:liaozh26@mail2.sysu.edu.cn}{liaozh26@mail2.sysu.edu.cn}
+\quad\textbf{Website} \href{https://murry-liao.github.io}{murry-liao.github.io}
+\quad\textbf{GitHub} \href{https://github.com/murry-liao}{murry-liao}
+\end{itemize}
+
+
+
+%---------------------------------------------------------
+\section*{Education \& Research Experience}
+
+\cvrow{Sep 2021 -- \\ Jul 2026}{%
+  \textbf{Sun Yat-sen University}, China \textperiodcentered\ PhD \textperiodcentered\ (Supervisor: Prof. Long Zhu)\\
+  Sino-French Institute of Nuclear Engineering and Technology 
+}
+\cvrow{Apr 2025 -- \\ Dec 2025}{%
+  \textbf{Kyoto University}, Japan \textperiodcentered\ Research Visitor
+  \textperiodcentered\ (Host: Prof. Kouichi Hagino)\\
+  Department of Physics, Graduate School of Science  
+  %
+}
+\cvrow{Sep 2017 -- \\ Jun 2021}{%
+  \textbf{North China Electric Power University}, China \textperiodcentered\ B.Sc.\\
+  Nuclear Science and Technology.%
+}
+
+%---------------------------------------------------------
+\section*{Graduate Awards}
+
+\cvrow{2026.6}{\textbf{Outstanding Graduate of Sino-French Institute of Nuclear Engineering and Technology} }
+
+\cvrow{2024.11}{\textbf{Student Outstanding Report Award} \textperiodcentered\ 3rd Symposium on Nuclear Physics in the Guangdong--Hong Kong--Macao Greater Bay Area, Shenzhen, China}
+
+
+
+
+%---------------------------------------------------------
+\section*{Academic meeting  \&  Talks (Selected)}
+
+\cvrow{2026.10}{\textbf{A unified description of low-energy fusion and multinucleon-transfer
+  reactions within the Coupled Master--Langevin model} \textperiodcentered\ Seminar, Department of
+  Physics, Kyoto University}
+\cvrow{2025.12}{\textbf{Determination of nuclear deformations with an emulator for sub-barrier
+  fusion reactions} \textperiodcentered\ 10th Kansai Nuclear Many-Body Seminar, Osaka Metropolitan
+  University, Japan}
+\cvrow{2024.11}{\textbf{Angular distribution in the multinucleon transfer reaction}
+  \textperiodcentered\ 3rd Symposium on Nuclear Physics in the Guangdong--Hong Kong--Macao Greater
+  Bay Area, Shenzhen, China}
+\cvrow{2024.10}{\textbf{Angular distribution in the multinucleon transfer reaction}
+  \textperiodcentered\ 2nd Multinucleon Transfer Reactions Symposium, Changsha, China}
+%---------------------------------------------------------
+
+\section*{Open Source \& Research Software}
+\textbf{Coupled-channels model \& emulator:} Fortran 90 / Python solver for heavy-ion fusion
+coupled-channels calculations and reduced-basis emulator development; includes a rewrite of
+CCFULL and multiple numerical solution methods.
+\href{https://github.com/murry-liao/CCFULL_ReduceBasisMethod_Emulator}{Project repository}\\[3pt]
+\textbf{Nuclear potential surface:} Fortran program for Coulomb-barrier and
+potential-energy-surface description
+\href{https://murry-liao.github.io/file_code/}{Project repository}
+%---------------------------------------------------------
+
+%\newpage
+\pagestyle{fancy}
+\fancyhf{}
+\renewcommand{\headrulewidth}{0pt}
+\fancyhead[R]{\footnotesize\color{muted} ZEHONG LIAO \ /\ ACADEMIC CV \ /\ 2026}
+\fancyfoot[C]{\footnotesize\color{muted} Zehong Liao \textbar\ ACADEMIC CV \ \textperiodcentered\ \ \thepage}
+
+%---------------------------------------------------------
+\newpage
+\section*{List of publications}
+\textit{13 publications in total; 6 first-author papers and 7 collaborative works
+are listed below.}
+
+\textit{The three most significant papers are marked by \textcolor{red}{*}}
+
+\vspace{5pt}
+
+\cvnum{01}{\textbf{Determination of nuclear deformations with an emulator for sub-barrier fusion
+  reactions \textcolor{red}{*}} \\
+  \underline{Z.~H.~Liao}, K. Hagino, L. Zhu, S. Yoshida, K. Uzawa.
+  Phys. Rev. C \textbf{113}, 044611 (2026).
+  \textperiodcentered\ \href{https://journals.aps.org/prc/abstract/10.1103/8ycb-lrqq}{DOI}}
+
+\cvnum{02}{\textbf{Mechanism of the quasielastic scattering based on the dinuclear system concept \textcolor{red}{*}}
+  \textcolor{accent}{[Letter]}\\
+  \underline{Z.~H.~Liao}, Y. Yang, Z. P. Gao, J. Su, L. Zhu.
+  Phys. Rev. C \textbf{112}, L051601 (2025).
+  \textperiodcentered\ \href{https://doi.org/10.1103/yfkd-w7gs}{DOI}}
+
+\cvnum{03}{\textbf{Quantifying angular distributions in multinucleon transfer reactions with a
+  semiclassical method} \\
+   \underline{Z.~H.~Liao}, Z. P. Gao, Y. Yang, Y. P. Fang, L. Zhu, J. Su.
+  Phys. Rev. C \textbf{111}, 024605 (2025).
+  \textperiodcentered\ \href{https://journals.aps.org/prc/abstract/10.1103/PhysRevC.111.024605}{DOI}}
+
+\cvnum{04}{\textbf{Shell effects on the drift and fluctuation in multinucleon transfer reactions}
+  \\
+  \underline{Z.~H.~Liao}, Z. P. Gao, Y. Yang, L. Zhu, J. Su.
+  Phys. Rev. C \textbf{109}, 054612 (2024).
+  \textperiodcentered\ \href{https://journals.aps.org/prc/abstract/10.1103/PhysRevC.109.054612}{DOI}}
+
+\cvnum{05}{\textbf{Optimal detection angles for producing $N=126$ neutron-rich isotones in
+  multinucleon transfer reactions} \textcolor{accent}{[Letter]}\\
+  \underline{Z.~H.~Liao}, L. Zhu, Z. P. Gao, J. Su, C. Li.
+  Phys. Rev. Research \textbf{5}, L022021 (2023).
+  \textperiodcentered\ \href{https://journals.aps.org/prresearch/abstract/10.1103/PhysRevResearch.5.L022021}{DOI}}
+
+\cvnum{06}{\textbf{Dynamics of charge equilibration and effects on producing neutron-rich isotopes
+  around $N=126$ in multinucleon transfer reactions} \\
+  \underline{Z.~H.~Liao}, L. Zhu, J. Su, C. Li.
+  Phys. Rev. C \textbf{107}, 014614 (2023).
+  \textperiodcentered\ \href{https://journals.aps.org/prc/abstract/10.1103/PhysRevC.107.014614}{DOI}}
+
+\cvnum{07}{\textbf{Correlation of multiple physical quantities in multinucleon transfer reactions:
+  insight into production of isotopes near the shell closure $N=152$ \textcolor{red}{*}}
+  \textcolor{accent}{[Co-author \textperiodcentered\ Editors' Suggestion]}\\
+   Z. M. Shen, \underline{Z.~H.~Liao}, L. Zhu.
+  Phys. Rev. C \textbf{113}, L021601 (2026).
+  \textperiodcentered\ \href{https://doi.org/10.1103/xbtz-bvmc}{DOI}}
+
+\cvnum{08}{\textbf{Emulating multichannel scattering based on eigenvector continuation in the
+  discrete-basis formalism} \\
+  K. Hagino, \underline{Z.~H.~Liao}, S. Yoshida, M. Kimura, K. Uzawa.
+  Phys. Rev. C \textbf{112}, 024618 (2025).
+  \textperiodcentered\ \href{https://journals.aps.org/prc/abstract/10.1103/zpsz-7jld}{DOI}}
+
+\cvnum{09}{\textbf{Production of actinide isotopes near $\theta_{\mathrm{lab}}=0^{\circ}$ in
+  multinucleon transfer
+  reaction \textsuperscript{238}U + \textsuperscript{248}Cm} \\
+  Y. Yang, L. Zhu, \underline{Z.~H.~Liao}, Z. P. Gao, Y. P. Fang, J. Su, Z. Liu, D. S. Hou, H. Huang, C. Li,
+  F. S. Zhang.\\ \mbox{Phys. Lett. B \textbf{862}, 139318 (2025).
+  \textperiodcentered\ \href{https://doi.org/10.1016/j.physletb.2025.139318}{DOI}}}
+
+\cvnum{10}{\textbf{New insight into the N/Z and mass equilibration in heavy-ion collisions}
+  \\
+  Y. Yang, \underline{Z.~H.~Liao}, Z. P. Gao, L. Zhu, J. Su, C. Li.
+  Phys. Rev. C \textbf{111}, 024602 (2025).
+  \textperiodcentered\ \href{https://journals.aps.org/prc/abstract/10.1103/PhysRevC.111.024602}{DOI}}
+
+\cvnum{11}{\textbf{Bayesian uncertainty quantification for synthesizing superheavy elements}
+ \\
+  Y. P. Fang, Z. P. Gao, Y. N. Zhang, \underline{Z.~H.~Liao}, Y. Yang, J. Su, L. Zhu. \mbox{Phys. Lett. B
+  \textbf{858}, 139069 (2024).
+  \textperiodcentered\ \href{https://doi.org/10.1016/j.physletb.2024.139069}{DOI}}}
+
+\cvnum{12}{\textbf{Role of the isospin diffusion on the cluster transfer in \textsuperscript{12,14}C + \textsuperscript{209}Bi
+  reactions} \textcolor{accent}{\mbox{[Letter]}}\\
+  Z. P. Gao, Y. N. Zhang, L. Zhu, \underline{Z.~H.~Liao}, Y. Yang, C. C. Guo, J. Su.\\ \mbox{Phys. Rev. C
+  \textbf{109}, L041605 (2024).
+  \textperiodcentered\ \href{https://journals.aps.org/prc/abstract/10.1103/PhysRevC.109.L041605}{DOI}}}
+
+\cvnum{13}{\textbf{Constraining the Woods--Saxon potential in fusion reactions based on the
+  neural network} \\
+  Z. P. Gao, S. Y. Liu, P. W. Wen, \underline{Z.~H.~Liao}, Y. Yang, J. Su, Y. J. Wang, L. Zhu.\\ \mbox{Phys. Rev. C
+  \textbf{109}, 024601 (2024).
+  \textperiodcentered\ \href{https://journals.aps.org/prc/abstract/10.1103/PhysRevC.109.024601}{DOI}}}
+
+
+
+
+
+%---------------------------------------------------------
+\newpage
+\section*{Research history}
+I have finished my PhD degree at
+\textbf{Sun Yat-sen University, China (July 2026).} My research focuses on low-energy nuclear physics, aiming to understand how nuclei are produced and how nuclear structure affects reaction dynamics. During my PhD, I published six articles in Physical Review C and Physical Review Research. My work can be broadly divided into three research directions:
+\begin{itemize}[leftmargin=1.2em,itemsep=4pt,topsep=2pt,label={\color{accent}$\blacktriangleright$}]
+\item \textbf{The study of multinucleon transfer (MNT) reactions to expand the nuclear chart.}
+
+Exotic nuclei which do not exist naturally must be produced through nuclear reactions. For this purpose, multinucleon transfer (MNT) reactions are regarded as a promising approach to explore the unknown $N=126$ nuclei [1]. Here, MNT is defined as a reaction in which many nucleons (protons and neutrons) are transferred from one nucleus to the other nucleus during the reaction. In most cases, this is accompanied by a significant loss of kinetic energy and a wide angular distribution in the exit channel. While these challenges remain very significant, they have not been well understood for a practical application of MNT reactions to produce exotic nuclei.
+
+In this area of research, I applied and further developed the dinuclear system model to investigate MNT reactions. In this model, the nuclear reaction potential energy surface is first constructed using the macroscopic--microscopic approach and then a master equation is solved to obtain the probability distribution of reaction products [2]. I successfully showed that the model effectively describes the cross sections of MNT reactions. Moreover, I quantitatively predicted production cross-sections and angular distributions of unknown nuclides, particularly in the neutron-rich $N=126$ region, and proposed optimal projectile-target combinations, incident energies, and detector angles [3, 4, 5]. These works are important, as they have provided theoretical guidance for experimental design, enabling efficient detection.
+
+\item \textbf{Fusion reactions and the extraction of nuclear deformation.} 
+
+It has been well recognized that many nuclei are deformed in the ground state. Such nuclear deformation plays an important role in low-energy heavy-ion fusion reactions. For instance, the static deformation of nuclei strongly affects experimental observables such as fusion cross sections. Using this property, nuclear deformation parameters can be extracted by comparing experimental data with theoretical calculations based on the coupled-channels model, which is a quantum mechanical reaction theory for multi-channel problems [6]. However, traditional coupled-channels calculations require extensive computations when many parameters are involved. To address this problem, I successfully constructed a coupled-channels emulator based on the Reduced Basis method (Eigenvector Continuation). This approach significantly accelerates the calculation while maintaining high accuracy [7]. Applying this method to heavy-ion fusion reactions for systems such as \textsuperscript{16}O +  \textsuperscript{144,154}Sm and \textsuperscript{16}O + \textsuperscript{186}W, I successfully extracted the nuclear deformation parameters of the target nuclei. This work has provided an efficient theoretical tool for systematically exploring intrinsic nuclear shapes through nuclear reactions [8, 9]. This work was carried out with my host Prof. Kouichi Hagino during my stay at Kyoto University in 2025.
+
+\item \textbf{Nuclear Reaction Computation Methods} 
+
+Stable and efficient numerical methods are crucial for solving the coupled-channels equations. I developed several numerical methods for solving the coupled-channels equations, including the modified Numerov method, the R-matrix method, and the discrete-basis method. I have also developed a reduced-basis emulator for the coupled-channels model, which can significantly accelerate the calculation of fusion cross sections. 
+
+\textbf{Reference:}
+
+[1] Y. X. Watanabe, Y. H. Kim, S. C. Jeong, et al., Physical Review Letters 115, 172503 (2015)
+
+[2] L. Zhu, J. Su, W. J. Xie and F. S. Zhang, Physics Letters B 767 (2017) 437--442
+
+[3] Z. H. Liao, L. Zhu, J. Su and C. Li, Physical Review C 107, 014614 (2023)
+
+[4] Z. H. Liao, L. Zhu, Z. P. Gao, J. Su and C. Li, Physical Review Research 5, L022021 (2023)
+
+[5] Z. H. Liao, Z. P. Gao, Y. Yang, L. Zhu and J. Su, Physical Review C 109, 054612 (2024)
+
+[6] Y. K. Gupta, V. B. Katariya, G. K. Prajapati, K. Hagino, et al., Physics Letters B 845 (2023) 138120
+
+[7] D. Frame, R. Z. He, I. Ipsen, D. Lee, D. Lee and E. Rrapaj, Physical Review Letters 121, 032501 (2018)
+
+[8] K. Hagino, Z. H. Liao, S. Yoshida, M. Kimura, K. Uzawa, et al., Physical Review C 112, 024618 (2025) 
+
+[9] Z. H. Liao, K. Hagino, L. Zhu, S. Yoshida, K. Uzawa, et al., Physical Review C 113, 044611 (2026)
+
+\end{itemize}
+
+
+
+%---------------------------------------------------------
+\newpage
+\section*{Research plan}
+\setlength{\parskip}{4pt}
+
+\plansub{Background of proposed research plan}
+
+\begin{wrapfigure}{r}{0.48\linewidth}
+  \centering
+  \includegraphics[width=\linewidth]{Fig1.png}
+  \caption{One- and two-neutron transfer probabilities for \textsuperscript{40}Ca\,+\,\textsuperscript{96}Zr as a function of the distance of closest approach $D$. Circles: experimental data [3]. Dotted and solid lines: schematic coupled-channels calculations. Dashed line: the pure sequential limit $(P_{1\mathrm{n}})^2/4$. Taken from Ref.~[2].}
+\end{wrapfigure}
+
+Pairing is one of the most fundamental correlations in nuclei, and two-nucleon transfer reactions have long been regarded as its most direct probe [1]. Heavy-ion transfer well below the Coulomb barrier is particularly suited for this purpose, because nuclear absorption is weak at the large distances involved and the transfer probabilities can be followed as a function of the distance of closest approach $D$ [1]. Without pairing correlation, i.e., for purely sequential transfer, the two-neutron transfer probability is $P_{2\mathrm{n}}=(P_{1\mathrm{n}})^2/4$ rather than the often assumed $(P_{1\mathrm{n}})^2$ [2]. As shown in Fig.~1, the measured $P_{2\mathrm{n}}$ for \textsuperscript{40}Ca\,+\,\textsuperscript{96}Zr exceeds this limit by about one order of magnitude [3]. Such data have also motivated the search for a nuclear analog of the Josephson effect, i.e., the coherent tunneling of Cooper pairs between superfluid nuclei, for which a first direct test has recently been performed with the PRISMA spectrometer coupled to the AGATA $\gamma$-ray array [1].
+
+The theoretical description of this enhancement, however, is still unsettled. In coupled-channels (CC) calculations, a direct coupling between the entrance and the pair-transfer channels improves the fit to the transfer data and allows a simultaneous description of transfer and fusion for \textsuperscript{40}Ca\,+\,\textsuperscript{96}Zr [4], but its strength is treated as an adjustable parameter. Two recent microscopic time-dependent calculations for this system reached different conclusions: superfluid time-dependent density-functional theory (TDSLDA) reproduces the observed enhancement factor [5], whereas a calculation with BCS pairing underestimates $P_{2\mathrm{n}}$ below the barrier, which was attributed to missing quantum fluctuations [6]. Approximations have been tested against exact solutions for a single valence neutron in one dimension [7]. To my knowledge, however, an exact benchmark for pair transfer between bound heavy nuclei at sub-barrier energies, which can be compared directly with the measured $D$ dependence, has not yet been constructed.
+
+\plansub{Purpose of proposed research}
+
+Therefore, a fully microscopic and quantitative description of pair transfer reactions remains an open problem. The goal of this project is to develop a unified theoretical framework combining the time-dependent solution of the Schr\"odinger equation (TDSE) [7] and time-independent coupled-channels (CC) theory [4] to investigate two-particle transfer reactions. The overall research framework, illustrated in Fig.~2, consists of three components.
+
+\textbf{(i) Exact benchmark.} In this project, the exact solutions obtained from the TDSE for a simplified two-neutron model will provide a more realistic description of the reaction dynamics and spatial correlations. We can also use them as a reference to test different approximation schemes involved in the CC formalism.
+
+\textbf{(ii) Microscopic couplings.} At the same time, the time-independent coupled-channels framework will be improved by incorporating microscopic overlap functions for transfer couplings [8]. Non-orthogonality effects in the transfer channels will also be explicitly included, allowing for a more consistent description of two-particle transfer mechanisms.
+
+\textbf{(iii) Bayesian analysis.} To quantitatively validate pair transfer induced by pair correlations, these methods will be applied to the \textsuperscript{40}Ca\,+\,\textsuperscript{96}Zr, \textsuperscript{116}Sn\,+\,\textsuperscript{60}Ni, and \textsuperscript{206}Pb\,+\,\textsuperscript{118}Sn systems, together with the fusion data of \textsuperscript{40}Ca\,+\,\textsuperscript{96}Zr [9], in a Bayesian analysis based on reduced-basis emulators [10], yielding posterior distributions and enabling model comparison. Systematic comparisons between our theoretical calculations and these existing experimental data will provide a solid ground to evaluate the microscopic description of nn, pp, and pn pairing correlations.
+
+\plansub{Proposed plan}
+
+\textbf{First year:} In the first half of the year, the applicant will begin implementing the time-dependent solution of the Schr\"odinger equation for a simplified model describing two-particle transfer reactions, inspired by Ref.~[7]. This model will allow an exact solution of the reaction dynamics, which will be used as a benchmark. In the second half of the year, the applicant will investigate how pairing correlations and spatial correlations of a Cooper pair influence the transfer probabilities. These results will provide guidance for constructing realistic transfer couplings in the coupled-channels approach.
+
+\textbf{Second year:} The time-independent coupled-channels framework will be improved by incorporating pair transfer coupling via microscopic overlap function. In particular, the effects of pairing correlations and non-orthogonality in the transfer channels will be explicitly included. The developed framework will then be applied to the analysis of two-particle transfer reactions such as \textsuperscript{40}Ca\,+\,\textsuperscript{96}Zr, \textsuperscript{116}Sn\,+\,\textsuperscript{60}Ni, and \textsuperscript{206}Pb\,+\,\textsuperscript{118}Sn. Systematic calculations of transfer probabilities and cross sections will be performed and compared with available experimental data. At the same time, the applicant will analyze the nn, pp, and pn pairing correlations within the same model. This will offer reliable theoretical understanding for the pair transfer reaction. 
+
+
+\begin{center}
+\begin{tikzpicture}[
+  font=\footnotesize,
+  box/.style={draw=accent, line width=0.6pt, fill=accent!7, rounded corners=2pt,
+              text width=4.3cm, align=center, inner sep=4pt, minimum height=1.55cm},
+  data/.style={draw=rule, line width=0.6pt, fill=rule!20, rounded corners=2pt,
+               text width=4.3cm, align=center, inner sep=3pt},
+  arr/.style={-{Latex[length=2mm]}, line width=0.8pt, draw=accent},
+  lab/.style={font=\scriptsize\itshape, text=black!65}
+]
+\node[box] (b1) {\textbf{(i) Exact benchmark} (year 1)\\[1pt] two neutrons with pairing, TDSE\\ $P_{1\mathrm{n}}$, $P_{2\mathrm{n}}$, enhancement factor};
+\node[box, right=1.2cm of b1] (b2) {\textbf{(ii) Microscopic couplings} (year 2)\\[1pt] overlap functions and\\ non-orthogonality in realistic CC};
+\node[box, right=1.2cm of b2] (b3) {\textbf{(iii) Bayesian analysis} (year 2)\\[1pt] reduced-basis emulators,\\ posteriors, model comparison};
+\draw[arr] (b1) -- node[lab, above] {tests} (b2);
+\draw[arr] (b2) -- node[lab, above] {CC model} (b3);
+\node[data, below=0.5cm of b3] (d) {transfer: \textsuperscript{40}Ca\,+\,\textsuperscript{96}Zr, \textsuperscript{116}Sn\,+\,\textsuperscript{60}Ni, \textsuperscript{206}Pb\,+\,\textsuperscript{118}Sn\\ fusion: \textsuperscript{40}Ca\,+\,\textsuperscript{96}Zr};
+\draw[arr] (d) -- (b3);
+\end{tikzpicture}
+\captionof{figure}{Overview of the proposed research. The exact solution of a two-neutron model (i) is used to test the approximations of coupled-channels (CC) calculations, which are then built on microscopic transfer couplings (ii) and confronted with transfer and fusion data in a Bayesian analysis based on reduced-basis emulators (iii).}
+\end{center}
+
+\plansub{Expected results and impacts}
+
+The proposed research is expected to establish a unified theoretical framework for the microscopic description of two-particle transfer reactions at sub-barrier energies by combining the time-dependent solution of the Schr\"odinger equation with time-independent coupled-channels theory.
+
+\begin{planlist}
+\item[] (1) By incorporating pairing correlations and non-orthogonality effects in a microscopic manner, the developed model will provide a more realistic description of neutron-neutron, proton-proton, and proton-neutron pair transfer processes. The results are expected to clarify the dynamical role of nucleon pairing correlations in heavy-ion reactions and improve the quantitative interpretation of experimental transfer data.
+\item[] (2) The proposed framework will be applied to reactions such as \textsuperscript{40}Ca\,+\,\textsuperscript{96}Zr, \textsuperscript{116}Sn\,+\,\textsuperscript{60}Ni, and \textsuperscript{206}Pb\,+\,\textsuperscript{118}Sn, where experimental data are available. Systematic comparisons between theoretical predictions and experimental observations will provide new insights into the mechanisms of pair transfer at sub-barrier energies.
+\item[] (3) The new method will provide a useful tool to investigate the pairing correlation in neutron-rich nuclei, for which the pairing correlation plays a crucial role in its description.
+\item[] (4) More broadly, this research will contribute to a deeper understanding of nuclear pairing correlations and their role in nuclear reactions. The relevant code will be released and published, providing a reliable tool for analyzing future experiments.
+\end{planlist}
+
+\setlength{\parskip}{0pt}
+\plansub{References}
+{\footnotesize\raggedright
+\begin{multicols}{2}
+\begin{enumerate}[label={[\arabic*]},leftmargin=2.2em,labelsep=0.4em,itemsep=0pt,parsep=0pt,topsep=0pt]
+\item L. Corradi, EPJ Web Conf. \textbf{306}, 01015 (2024).
+\item K. Hagino and G. Scamps, Phys. Rev. C \textbf{92}, 064602 (2015).
+\item L. Corradi \textit{et al.}, Phys. Rev. C \textbf{84}, 034603 (2011).
+\item G. Scamps and K. Hagino, Phys. Rev. C \textbf{92}, 054614 (2015).
+\item I. Abdurrahman \textit{et al.}, Phys. Rev. C \textbf{114}, L021602 (2026).
+\item D. D. Zhang \textit{et al.}, Phys. Rev. C \textbf{114}, 014628 (2026).
+\item L. Moschini, A. M. Moro, and A. Vitturi, Phys. Rev. C \textbf{103}, 014604 (2021).
+\item J. M. Bang \textit{et al.}, Phys. Rep. \textbf{125}, 253 (1985).
+\item A. M. Stefanini \textit{et al.}, Phys. Lett. B \textbf{728}, 639 (2014).
+\item Z. H. Liao, K. Hagino, L. Zhu, S. Yoshida, and K. Uzawa, Phys. Rev. C \textbf{113}, 044611 (2026).
+\end{enumerate}
+\end{multicols}}
+
+
+\end{document}
