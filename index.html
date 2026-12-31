@@ -1,250 +1,110 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
   <head>
-  <title>Résumé</title>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
-  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css" rel="stylesheet">
-  <link href="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.css" rel="stylesheet">
-  <link rel="stylesheet" href="/resume.css">
+  <title>Zehong Liao</title>
+  <link rel="stylesheet" href="/academic.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.css">
+  
 <meta name="generator" content="Hexo 8.0.0"></head>
 
   <body>
-  <nav class="site-nav">
-  <div class="site-nav-inner">
+    <nav class="site-nav" aria-label="Main navigation">
+  <div class="nav-inner">
     <a class="brand" href="/">Zehong Liao</a>
     <div class="nav-links">
-      <a href="#education">Education</a>
-      <a href="#RecentTalk">Talks</a>
-      <a href="#LectureandNotes">Lectures</a>
-      <a href="#Listofpublication">Publications</a>
-      <a href="#Code">Code</a>
+      <a href="/file_publication/">Publications</a>
+      <a href="/file_talk/">Talks</a>
+      <a href="/file_lecture/">Notes</a>
+      <a href="/#code">Code</a>
+      <a href="/file_cv/cv.pdf">CV</a>
     </div>
   </div>
 </nav>
 
-  <div class="container">
-  <header>
-    <div class="name-wrapper">
-      <div id="fullname" class="title">
-        Home Page of Liao Zehong
-      </div>
-      <div id="jobtitle" class="sub-title">
-        
-      </div>
-    </div>
-    <div id="contact" class="contact">
-      
-      <div class="contact-item">
-        
-        <i class="fa fa-envelope aria-hidden="true></i> liaozehong98phys@gmail.com, liaozh26@mail2.sysu.edu.cn
-        
-      </div>
-      
-      <div class="contact-item">
-        
-        <a target="_blank" rel="noopener" href="https://github.com/murry-liao">
-        
-        <i class="fa fa-github aria-hidden="true></i> my-github
-        
-        </a>
-        
-      </div>
-      
-      <div class="contact-item">
-        
-        <a href="/file_cv/cv.pdf">
-        
-        <i class="fa fa-file-pdf-o aria-hidden="true></i> Download CV
-        
-        </a>
-        
-      </div>
-      
-    </div>
-    <div class="portrait">
-      
-      <img class="author-img" src="/img/Squirtle.png" alt="author-img"/>
-      
-    </div>
+    <main class="shell home">
+      <header class="intro">
+        <p class="eyebrow">Nuclear physics</p>
+        <h1>Zehong Liao</h1>
+        <p class="intro-text">I study low-energy heavy-ion reactions, including multinucleon transfer and heavy-ion fusion. My research uses transport models, coupled-channels methods and emulators to explore nuclear reaction dynamics.</p>
+        <div class="contact-links">
+          <a href="mailto:liaozehong98phys@gmail.com">liaozehong98phys@gmail.com</a>
+          <a href="mailto:liaozh26@mail2.sysu.edu.cn">liaozh26@mail2.sysu.edu.cn</a>
+          <a target="_blank" rel="noopener" href="https://github.com/murry-liao">GitHub</a>
+          <a href="/file_cv/cv.pdf">Download CV ↗</a>
+        </div>
+      </header>
+      <section class="home-section education-section">
+        <h2>Education &amp; research visits</h2>
+        <ul class="project-list">
+          
+          <li><strong>North China Electric Power University</strong><p>B.Sc. Physics · Sep 2017 - Jun 2021</p></li>
+          
+          <li><strong>Sun Yat-sen University</strong><p>D.Sc. Physics (Supervisor -- Zhu Long) · Sep 2021 - July 2026</p></li>
+          
+          <li><strong>Department of Physics, Kyoto University</strong><p>Research visitor (Co-worker -- Kouichi Hagino) · April 2025 - Dec 2025</p></li>
+          
+        </ul>
+      </section>
+      <section class="home-section">
+        <h2>Research resources</h2>
+        <div class="resource-list">
+          <a href="/file_publication/"><strong>Publications →</strong><span>Journal articles and preprints</span></a>
+          <a href="/file_talk/"><strong>Talks &amp; slides →</strong><span>Conference presentations and seminars</span></a>
+          <a href="/file_lecture/"><strong>Lecture notes →</strong><span>Notes on nuclear physics and dynamics</span></a>
+        </div>
+      </section>
+      <section class="home-section" id="code">
+        <h2>Code projects</h2>
+        <ul class="project-list">
+          
+          <li>
+            <a class="paper-title" target="_blank" rel="noopener" href="https://github.com/murry-liao/Phenomenological-Potentials">Phenomenological Potential</a>
+            <span class="language">Fortran 90</span>
+            <p>A programe to describe the Coulomb barrier and the potential energy surface</p>
+          </li>
+          
+          <li>
+            <strong>Dinuclear system model (not available)</strong>
+            <span class="language">Fortran 90</span>
+            <p>A programe to describe the multinucleon transfer reaction</p>
+          </li>
+          
+          <li>
+            <a class="paper-title" href="/file_code/CCFULL/">Coupled channel model</a>
+            <span class="language">Fortran 90</span>
+            <p>A programe to describe the subbarrier fusion reaction</p>
+          </li>
+          
+          <li>
+            <strong>Finite-range liquid-drop model (not available)</strong>
+            <span class="language">Fortran 90</span>
+            <p>A programe to calculate the mass</p>
+          </li>
+          
+          <li>
+            <strong>Two center shell model (not available)</strong>
+            <span class="language">Fortran 90</span>
+            <p>A programe to calculate the shell correction</p>
+          </li>
+          
+        </ul>
+      </section>
+    </main>
+    <footer class="site-footer">
+  <div class="shell">
+    <div>© Zehong Liao · Built with <a target="_blank" rel="noopener" href="https://hexo.io/">Hexo</a></div>
     
-    <p class="bio">I study low-energy heavy-ion reactions, with a focus on multinucleon transfer,  heavy-ion fusion, and the production of neutron-rich nuclei and superheavy  elements. My work explores shell effects, non-equilibration evolution, and  reaction dynamics using transport models and coupled-channels methods.
-I am also interested in stochastic dynamics, master equations, and reduced-basis emulators for nuclear reaction calculations.
-</p>
+    <div class="site-stats">
+      <span>Visitors <span id="busuanzi_site_uv">—</span></span>
+      <span>Page views <span id="busuanzi_site_pv">—</span></span>
+    </div>
+    <script src="https://cdn.busuanzi.cc/busuanzi/3.6.9/busuanzi.min.js" defer></script>
     
-  </header>
-
-  <section id="education" class="section-card">
-    <div class="section-title">
-      Education
-    </div>
-    <div class="section-content">
-      
-      <div class="block">
-        <div class="block-title">
-          
-          North China Electric Power University
-          
-        </div>
-        <div class="block-subtitle">
-          Sep 2017 - Jun 2021
-        </div>
-        <div class="block-content">
-          B.Sc. Physics
-        </div>
-      </div>
-      
-      <div class="block">
-        <div class="block-title">
-          
-          Sun Yat-sen University
-          
-        </div>
-        <div class="block-subtitle">
-          Sep 2021 - July 2026
-        </div>
-        <div class="block-content">
-          D.Sc. Physics (Supervisor -- Zhu Long)
-        </div>
-      </div>
-      
-      <div class="block">
-        <div class="block-title">
-          
-          Department of Physics, Kyoto University
-          
-        </div>
-        <div class="block-subtitle">
-          April 2025 - Dec 2025
-        </div>
-        <div class="block-content">
-          Research visitor (Co-worker -- Kouichi Hagino)
-        </div>
-      </div>
-      
-    </div>
-  </section>
-
-  <div class="module-grid">
-
-    <section id="RecentTalk" class="section-card">
-      <div class="section-title">Recent Talk</div>
-      <ul class="section-content">
-        
-        <li><a href="/file_talk/"><strong>My Recent Talk</strong></a></li>
-        
-      </ul>
-    </section>
-
-    <section id="LectureandNotes" class="section-card">
-      <div class="section-title">Lecture and Notes</div>
-      <ul class="section-content">
-        
-        <li><a href="/file_lecture/NFTSD/">Nonequilibrium Field Theories and Stochastic Dynamics</a></li>
-        
-        <li><a href="/file_lecture/CCFULL/main.pdf">Coupled channel formalism and the emulator</a></li>
-        
-        <li><a href="/file_lecture/">All notes →</a></li>
-        
-      </ul>
-    </section>
-
-    <section id="Listofpublication" class="section-card">
-      <div class="section-title">List of publication</div>
-      <ul class="section-content">
-        
-        <li><a href="/file_publication/">My Publication</a></li>
-        
-      </ul>
-    </section>
-
+    
   </div>
-
-  <section id="Code" class="section-card">
-    <div class="section-title">Code</div>
-    <ul class="section-content code-content">
-      
-      <li>
-        
-        <a target="_blank" rel="noopener" href="https://github.com/murry-liao/Phenomenological-Potentials"><strong>Phenomenological Potential</strong></a>
-        
-        <div class="block-content">
-          A programe to describe the Coulomb barrier and the potential energy surface
-        </div>
-        <span class="lang-tag">Fortran 90</span>
-      </li>
-      
-      <li>
-        
-        <strong class="muted">Dinuclear system model (not available)</strong>
-        
-        <div class="block-content">
-          A programe to describe the multinucleon transfer reaction
-        </div>
-        <span class="lang-tag">Fortran 90</span>
-      </li>
-      
-      <li>
-        
-        <a href="/file_code/CCFULL/"><strong>Coupled channel model</strong></a>
-        
-        <div class="block-content">
-          A programe to describe the subbarrier fusion reaction
-        </div>
-        <span class="lang-tag">Fortran 90</span>
-      </li>
-      
-      <li>
-        
-        <strong class="muted">Finite-range liquid-drop model (not available)</strong>
-        
-        <div class="block-content">
-          A programe to calculate the mass
-        </div>
-        <span class="lang-tag">Fortran 90</span>
-      </li>
-      
-      <li>
-        
-        <strong class="muted">Two center shell model (not available)</strong>
-        
-        <div class="block-content">
-          A programe to calculate the shell correction
-        </div>
-        <span class="lang-tag">Fortran 90</span>
-      </li>
-      
-    </ul>
-  </section>
-
-</div>
-
-  
-  <footer>
-  © 2021 - 2026 
-  
-  <a target="_blank" rel="noopener" href="https://github.com/murry-liao">
-  
-  Zehong Liao
-  
-  </a>
-  
-
-  
-  <br/>
-  Powered by <a target="_blank" rel="noopener" href="https://hexo.io/zh-cn/">Hexo</a> <i class="fa fa-heart aria-hidden="true></i> Theme <a target="_blank" rel="noopener" href="https://github.com/mtics/hexo-mtics-resume">Mtics Resume</a></span>
-
 </footer>
 
- 
-    <script async src="//busuanzi.ibruce.info/busuanzi/2.3/busuanzi.pure.mini.js"></script>
-    <span id="busuanzi_container_site_pv">本站总访问量<span id="busuanzi_value_site_pv"></span>次</span>
-    <span class="post-meta-divider">|</span>
-    <span id="busuanzi_container_site_uv">本站访客数<span id="busuanzi_value_site_uv"></span>人</span>
-  
-  
   </body>
 </html>
